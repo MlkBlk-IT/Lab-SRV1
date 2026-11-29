@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Lab-SRV1/main/docs/mlkblk-banner-v2.svg" width="100%" alt="Lab-SRV1 — Malik Belkacemi · MLKBLK-IT" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/Lab-SRV1/main/docs/mlkblk-banner-v5.svg" width="100%" alt="Lab-SRV1 — Malik Belkacemi · MLKBLK-IT" /></p>
 
 <img src="https://img.shields.io/badge/Windows%20Server%202025-ea4335?style=for-the-badge&logo=windows&logoColor=ea4335&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Hyper--V-009edc?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/PowerShell-5391fe?style=for-the-badge&logo=powershell&logoColor=5391fe&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Active%20Directory-4285f4?style=for-the-badge&labelColor=0b1f4d" />
 
@@ -28,6 +28,16 @@
 | **What it is** | An isolated **double-NAT lab** — a hardened SRV1 (Windows Server 2025) facing a deliberately vulnerable SRV2 (SMB). |
 | **Stack** | Windows Server 2025 · Hyper-V · PowerShell · Active Directory |
 | **Host** | Dell Latitude 5420 — 32 GB RAM, i7-1185G7, Iris Xe (0 VRAM) |
+
+## What's new — 2026-11-28 — Repository hygiene & unified visuals
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🔐 security | Full-history secret scan | gitleaks 8.30.1 · all branches · 0 findings |
+| 🧹 privacy | Git history sanitised: author identity → GitHub noreply; local network details redacted | verified on a fresh clone: 0 occurrences |
+| 🛡️ hardening | GitHub secret scanning + push protection enabled | repository settings |
+| 🎨 visuals | Unified MLKBLK banner v5 (same design system as the profile) | `docs/mlkblk-banner-v5.svg` |
+| ⚠️ note | Commit SHAs changed with the history rewrite — re-clone, or `git fetch && git reset --hard origin/<branch>` | — |
 
 ## Architecture
 
