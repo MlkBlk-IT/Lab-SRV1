@@ -29,6 +29,13 @@
 | **Stack** | Windows Server 2025 · Hyper-V · PowerShell · Active Directory |
 | **Host** | Dell Latitude 5420 — 32 GB RAM, i7-1185G7, Iris Xe (0 VRAM) |
 
+## What's new — 2026-12-02 — Unified visuals & portfolio sync
+
+| Tag | Change | Evidence |
+|---|---|---|
+| 🎨 ecosystem | Unified profile-hosted MLKBLK banner v5 + MLKBLK-IT ecosystem cross-link | commit `2bc0945` (2026-11-30) |
+| 🔄 sync | Portfolio-wide timestamp & status synchronization across all MLKBLK-IT repos | 2026-12-02 |
+
 ## What's new — 2026-11-28 — Repository hygiene & unified visuals
 
 | Tag | Change | Evidence |
