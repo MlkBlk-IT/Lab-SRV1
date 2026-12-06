@@ -5,6 +5,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/MlkBlk-IT/MlkBlk-IT/main/assets/mlkblk-banner-v5.svg" width="100%" alt="MLKBLK — AI infrastructure & agent-platform builder" /></p>
 
 <img src="https://img.shields.io/badge/Windows%20Server%202025-ea4335?style=for-the-badge&logo=windows&logoColor=ea4335&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Hyper--V-009edc?style=for-the-badge&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/PowerShell-5391fe?style=for-the-badge&logo=powershell&logoColor=5391fe&labelColor=0b1f4d" /> <img src="https://img.shields.io/badge/Active%20Directory-4285f4?style=for-the-badge&labelColor=0b1f4d" />
+<a href="https://github.com/MlkBlk-IT/Lab-SRV1/releases"><img src="https://img.shields.io/github/downloads/MlkBlk-IT/Lab-SRV1/total?style=for-the-badge&logo=github&label=Downloads&labelColor=0b1f4d&color=22c55e" alt="Downloads" /></a>
+<a href="https://github.com/MlkBlk-IT/Lab-SRV1"><img src="https://komarev.com/ghpvc/?username=MlkBlk-IT-Lab-SRV1&style=for-the-badge&color=0ea5e9&label=PAGE+VIEWS&labelColor=0b1f4d" alt="Page Views" /></a>
 
 </div>
 
